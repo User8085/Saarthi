@@ -1,6 +1,5 @@
 const BASE =
-  import.meta.env.VITE_API_URL ||
-  "https://saarthi-3-4xfs.onrender.com";
+  import.meta.env.VITE_API_URL || "http://localhost:5002/api";
 
 const getToken = () => localStorage.getItem("token");
 
